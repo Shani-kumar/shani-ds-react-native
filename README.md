@@ -4,7 +4,6 @@ A React Native design system for logistics mobile applications, engineered with 
 
 [Live Demo Placeholder](https://shani-ds.vercel.app) • [Architecture Guide](docs/ARCHITECTURE.md) • [Empirical AI Demo](ai-demo/README.md)
 
-Screenshots: coming soon
 
 ---
 
